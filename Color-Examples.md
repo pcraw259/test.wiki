@@ -1,5 +1,5 @@
-## Additional identification for color
-When using color, use additional identification.
+## Additional Identification for Color
+Use additional identification when using color to identify concepts.
 
 ![Center on Disabilities | California State University Northridge](https://github.com/pcraw259/test/blob/master/Center%20on%20Disabilities%20California%20State%20University%2C%20Northridge%20-%20cropped.jpg)
 
