@@ -1,6 +1,6 @@
-## Contrast for Small Text
+## Contrast for Smaller Text
 Include additional identification when using color to identify concepts.
 
-## Contrast for Large Text
+## Contrast for Larger Text
 Include additional identification when using color to identify concepts.
 
