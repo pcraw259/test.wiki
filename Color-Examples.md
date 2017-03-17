@@ -1,7 +1,7 @@
 ## Additional Identification for Color
 Use additional identification when using color to identify concepts.
 
-![Center on Disabilities | California State University Northridge](https://github.com/pcraw259/test/blob/master/Center%20on%20Disabilities%20California%20State%20University%2C%20Northridge%20-%20cropped.jpg)
+![Example required field with asterisks and red](https://raw.githubusercontent.com/pcraw259/test/master/required%20fields%20with%20asterisks%20and%20red.jpg)
 
 ## Microsoft Word Document Example
 Titles are also important within Microsoft Word documents.
