@@ -3,6 +3,7 @@
 * [Font Type Example](https://github.com/pcraw259/test/wiki/Font-Type-Example)
 * [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
 * [Color Examples](https://github.com/pcraw259/test/wiki/Color-Examples)
+* [Contrast Examples](https://github.com/pcraw259/test/wiki/Contrast-Examples)
 * [Test Link](https://github.com/pcraw259/test/wiki/Test)
 
 
