@@ -1,6 +1,6 @@
 ## Resources
 * [Document Title Examples](https://github.com/pcraw259/test/wiki/Document-Title-Examples)
 * [Font Type Example](https://github.com/pcraw259/test/wiki/Font-Type)
-* [Emphasis](https://github.com/pcraw259/test/wiki/Emphasis)
+* [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
 * [Test Link](https://github.com/pcraw259/test/wiki/Test)
 
