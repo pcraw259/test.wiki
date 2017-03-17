@@ -1,2 +1,3 @@
-## Webpage Example
-## MS Word Document Example
+# Examples
+## Webpage
+## MS Word Document
