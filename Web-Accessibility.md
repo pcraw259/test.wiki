@@ -1,9 +1,9 @@
 ## Important Resources
-* [Document Title Examples](https://github.com/pcraw259/test/wiki/Document-Title-Examples)
-* [Font Type Example](https://github.com/pcraw259/test/wiki/Font-Type-Example)
-* [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
-* [Color Examples](https://github.com/pcraw259/test/wiki/Color-Examples)
-* [Contrast Examples](https://github.com/pcraw259/test/wiki/Contrast-Examples)
+1 [Document Title Examples](https://github.com/pcraw259/test/wiki/Document-Title-Examples)
+2 [Font Type Example](https://github.com/pcraw259/test/wiki/Font-Type-Example)
+3 [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
+4 [Color Examples](https://github.com/pcraw259/test/wiki/Color-Examples)
+5 [Contrast Examples](https://github.com/pcraw259/test/wiki/Contrast-Examples)
 * [Test Link](https://github.com/pcraw259/test/wiki/Test)
 
 
