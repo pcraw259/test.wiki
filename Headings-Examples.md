@@ -1,4 +1,4 @@
-# Headings (h1, h2, h3)
+# h1, h2 and h3 Headings
 Screen reader users often like to navigate by headings. See below example with WCAG 2.0's Perceivable Success Criteria.
 
 # 1.	(h1) Perceivable
