@@ -1,5 +1,5 @@
 # Heading Types for Web
-Screen reader users often like to navigate by headings. See below example with WCAG 2.0's Perceivable Success Criteria. IT is best practice to start main content with <h1>
+Screen reader users often like to navigate by headings. See below example with WCAG 2.0's Perceivable Success Criteria. IT is best practice to start main content with (h1).
 
 # 1.	h1: Perceivable
 ## 1.1	h2: Text Alternatives
