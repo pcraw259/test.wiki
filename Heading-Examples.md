@@ -9,6 +9,3 @@ Screen reader users often like to navigate by headings. See below example with W
 ### 1.2.2	h3: Captions (Prerecorded)
 ### 1.2.3	h3: Audio Description or Media Alternative (Prerecorded)
 ### 1.2.4	h3: Captions (Live)
-### 1.2.5	h3: Audio Description (Prerecorded)
-### 1.2.6	h3: Sign Language (Prerecorded)
-### 1.2.7	h3: Extended Audio Description (Prerecorded)
