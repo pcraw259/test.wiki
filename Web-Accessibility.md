@@ -4,6 +4,14 @@
 3. [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
 4. [Color Examples](https://github.com/pcraw259/test/wiki/Color-Examples)
 5. [Contrast Examples](https://github.com/pcraw259/test/wiki/Contrast-Examples)
+6. Headings
+7. Links
+8. Images
+9. Iframes
+10. Multimedia
+11. Tables
+12. PDF Files
+13. Automated Accessibility Checks
 
 * [Test Link](https://github.com/pcraw259/test/wiki/Test)
 
