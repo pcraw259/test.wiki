@@ -14,4 +14,4 @@ Users can generate a list of all links on web page by typing Insert + F7 in JAWS
 
 ### Example 3
 >
-    Our <a href="https://goo.gl/W8eW78">newsletter from CSUN</a> is now avaliable online.
+    Our <a href="https://goo.gl/W8eW78">CSUN newsletter</a> is now avaliable online.
