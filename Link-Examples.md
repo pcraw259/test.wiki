@@ -6,7 +6,7 @@ Users can generate a list of all links on web page by typing Insert + F7 in JAWS
 ## Links must accurately explain the link destination
 ### Example 1
 >
-    Learn more event <a href="http://www.csun.edu/cod/conference">our membership</a>.
+    Learn more event <a href="http://www.csun.edu/cod/conference">**our membership**</a>.
 
 
 ### Example 2
