@@ -10,9 +10,3 @@
 9. [Iframes Examples](https://github.com/pcraw259/test/wiki/Iframes-Examples)
 10. [Multimedia Examples](https://github.com/pcraw259/test/wiki/Multimedia-Examples)
 11. [Table](https://github.com/pcraw259/test/wiki/Table-Example)
-12. PDF Files
-13. Automated Accessibility Checks
-
-
-
-For later: https://help.github.com/articles/organizing-information-with-tables/
