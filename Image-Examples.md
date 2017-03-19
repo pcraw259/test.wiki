@@ -1,4 +1,4 @@
-# Image Types for Web
+# Web Page Images
 ## Active Images
 Alt text should explain the purpose or function of the link used inside active images.
 
