@@ -1,5 +1,6 @@
 # Image Types for Web
 ## Active Images
+Alt text should explain a link's purpose or function for active images.
 
 ## Non-active Images
 
