@@ -4,7 +4,7 @@
 3. [Emphasis Examples](https://github.com/pcraw259/test/wiki/Emphasis)
 4. [Color Examples](https://github.com/pcraw259/test/wiki/Color-Examples)
 5. [Contrast Examples](https://github.com/pcraw259/test/wiki/Contrast-Examples)
-6. [Heading Examples](https://github.com/pcraw259/test/wiki/Headings-Examples)
+6. [Heading Examples](https://github.com/pcraw259/test/wiki/Heading-Examples)
 7. [Link Examples](https://github.com/pcraw259/test/wiki/Link-Examples)
 8. Images
 9. Iframes
