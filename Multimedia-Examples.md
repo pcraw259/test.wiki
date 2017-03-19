@@ -13,4 +13,4 @@ People who are deaf cannot access audio content and need audio transcribed into 
 
 # Video Captions
 Use Captions for Audio Content in Synchronized Media
-
+[Closed caption of the speech](https://github.com/pcraw259/test/blob/master/i'm%20not%20your%20inspiration%20captions.jpg)
