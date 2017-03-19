@@ -1,6 +1,6 @@
 # Image Types for Web
 ## Active Images
-In active images, alt text should explain the purpose or function of the link.
+Alt text should explain the purpose or function of the link used inside active images.
 
 ## Non-active Images
 
