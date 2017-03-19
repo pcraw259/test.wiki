@@ -12,6 +12,6 @@ People who are deaf cannot access audio content and need audio transcribed into 
 [Text transcript of speech](https://www.ted.com/talks/stella_young_i_m_not_your_inspiration_thank_you_very_much/transcript?language=en)
 
 # Video Captions
-## Closed Captions on Video
+## Closed Captions for Video
 Use closed captions for audio in synchronized media.
 ![Closed caption of the speech](https://github.com/pcraw259/test/blob/master/i'm%20not%20your%20inspiration%20captions.jpg)
