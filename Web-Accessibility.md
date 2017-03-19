@@ -8,7 +8,7 @@
 7. [Link Examples](https://github.com/pcraw259/test/wiki/Link-Examples)
 8. [Image Examples](https://github.com/pcraw259/test/wiki/Image-Examples)
 9. [Iframes Examples](https://github.com/pcraw259/test/wiki/Iframes-Examples)
-10. Multimedia
+10. [Multimedia Examples](https://github.com/pcraw259/test/wiki/Multimedia-Examples)
 11. Tables
 12. PDF Files
 13. Automated Accessibility Checks
