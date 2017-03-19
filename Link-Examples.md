@@ -8,9 +8,10 @@ Users can generate a list of all links on web page by typing Insert + F7 in JAWS
 >
     Learn more about <a href="http://www.csun.edu/cod/conference">our event</a>.
 
-
 ### Example 2
 >
     Read about the <a href="http://csunconference.org">2017 CSUN AT Conference</a>.
 
 ### Example 3
+>
+    Our <a href="https://goo.gl/W8eW78">newsletter from CSUN</a> is now avaliable online.
