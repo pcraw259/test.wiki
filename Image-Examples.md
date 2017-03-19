@@ -5,6 +5,7 @@ Alt text should explain the purpose or function of the link used inside active i
 Non-active images can convey information. Alt text for non-active images must convey the same information.
 
 ## Decorative Images
+Alt text should specify null text (alt="") with no space between quotes.
 
 ## Images of text
 
