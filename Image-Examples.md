@@ -1,4 +1,4 @@
-# Image Types
+# Image Types for Web
 ## Active Images
 
 ## Non-active Images
