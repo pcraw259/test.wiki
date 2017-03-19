@@ -11,5 +11,7 @@ Alt text should specify null text (alt="") with no space between quotes.
 Alt text should be the same as the text inside an image.
 
 ## Complex Images
+If alt text cannot serve the same purpose or objective of a complex image then provide alternative options. Provide a longdesc attribute to offer a long description.
 
 ## Multimedia Content
+For video and audio content provide caption or transcript alternatives.
