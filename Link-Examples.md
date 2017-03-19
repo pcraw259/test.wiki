@@ -6,6 +6,7 @@ Users can generate a list of all links on web page by typing Insert + F7 in JAWS
 ## Links must accurately explain the link destination
 ### Example 1
     Learn more about <a href="accessibilityassociation.org/membership">our membership</a>.
+> Blockquotes
 
 ### Example 2
 
