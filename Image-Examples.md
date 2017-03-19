@@ -8,6 +8,7 @@ Non-active images can convey information. Alt text for non-active images must co
 Alt text should specify null text (alt="") with no space between quotes.
 
 ## Images of text
+Alt text should be the same as the text inside an image.
 
 ## Complex Images
 
