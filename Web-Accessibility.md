@@ -13,8 +13,6 @@
 12. PDF Files
 13. Automated Accessibility Checks
 
-* [Test Link](https://github.com/pcraw259/test/wiki/Test)
-
 
 
 For later: https://help.github.com/articles/organizing-information-with-tables/
